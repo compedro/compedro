@@ -45,10 +45,10 @@ Actualmente cursando el Grado Superior en **Desarrollo de Aplicaciones Multiplat
 
 ## 📂 Repositorio Principal
 
-Estructura organizada por módulos y temas con las prácticas, ejercicios y proyectos desarrollados durante el ciclo.
+**Estructura organizada por módulos y temas con las prácticas, ejercicios y proyectos desarrollados durante el ciclo.**  
 📌 **[Acceso a Datos](https://github.com/compedro/AccesoADatos)**  
 📌 **[Dispositivos Moviles](https://github.com/compedro/Multimedia-DispositivosMoviles)**  
-📌 **[Servicios y Procesos](https://github.com/compedro/ServiciosProcesos)**  https://github.com/compedro/Interfaces
+📌 **[Servicios y Procesos](https://github.com/compedro/ServiciosProcesos)**  
 📌 **[Desarrollo de Interfaces](https://github.com/compedro/Interfaces)**
 
 
