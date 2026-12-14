@@ -47,6 +47,7 @@ Actualmente cursando el Grado Superior en **Desarrollo de Aplicaciones Multiplat
 ## 📂 Repositorio Principal
 
 **Estructura organizada por módulos y temas con las prácticas, ejercicios y proyectos desarrollados durante el ciclo.**  
+📌 **[TFG - Asistente documental clínico](https://github.com/compedro/clinical-document-assistant)**  
 📌 **[Acceso a Datos](https://github.com/compedro/AccesoADatos)**  
 📌 **[Dispositivos Moviles](https://github.com/compedro/Multimedia-DispositivosMoviles)**  
 📌 **[Servicios y Procesos](https://github.com/compedro/ServiciosProcesos)**  
