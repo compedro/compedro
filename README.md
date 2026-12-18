@@ -5,10 +5,24 @@
 
 **Analista Financiero e inversor reconvertido al desarrollo de software.** 
 
-Actualmente cursando el Grado Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)**, combinando más de 10 años de experiencia en análisis de datos, finanzas e inversión con el desarrollo de software y la ciberseguridad.
+Actualmente cursando el Grado Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)**, combinando más de 10 años de experiencia en análisis de datos, finanzas e inversión con el desarrollo de software.
 
-- 💼 **Perfil híbrido:** Visión de negocio, gestión de riesgos y mentalidad analítica aplicadas al desarrollo de soluciones informáticas eficientes.
-- 🎯 **Objetivo:** Incorporación en prácticas curriculares (500h - Marzo 2027) con proyección de continuidad en proyectos de desarrollo corporativo, ecosistema Microsoft (Azure/Power Platform) o Ciberseguridad.
+- 💼 **Perfil híbrido:** Visión de negocio, gestión de riesgos y mentalidad analítica aplicadas al desarrollo de soluciones eficientes.
+- 🎯 **Objetivo:** Incorporación en prácticas curriculares (500h - Marzo 2027) con proyección de continuidad en proyectos de desarrollo corporativo.
+
+---
+
+## 📂 Repositorio Principal
+
+**Estructura organizada por módulos y temas con las prácticas, ejercicios y proyectos desarrollados durante el ciclo.**  
+📌 **[TFG - Asistente documental clínico](https://github.com/compedro/clinical-document-assistant)**  
+
+📌 **[Acceso a Datos](https://github.com/compedro/AccesoADatos)**  
+📌 **[Dispositivos Moviles](https://github.com/compedro/Multimedia-DispositivosMoviles)**  
+📌 **[Servicios y Procesos](https://github.com/compedro/ServiciosProcesos)**  
+📌 **[Desarrollo de Interfaces](https://github.com/compedro/Interfaces)**
+
+📌 **[Proyecto Ecoloto ENNEplus – Enhancing VET National Networks through Eco-innovation](https://github.com/compedro/ecoLoto)**
 
 ---
 
@@ -41,18 +55,6 @@ Actualmente cursando el Grado Superior en **Desarrollo de Aplicaciones Multiplat
 - **Acceso a Datos:** Manejo de ficheros (caracteres, binarios, aleatorios), serialización de objetos y gestión de persistencia con bases de datos relacionales.
 - **Programación de Servicios y Procesos:** Gestión de procesos (`ProcessBuilder`), concurrencia, hilos y programación multihilo en Java.
 - **Desarrollo Móvil:** Creación de aplicaciones nativas para Android utilizando Kotlin.
-
----
-
-## 📂 Repositorio Principal
-
-**Estructura organizada por módulos y temas con las prácticas, ejercicios y proyectos desarrollados durante el ciclo.**  
-📌 **[TFG - Asistente documental clínico](https://github.com/compedro/clinical-document-assistant)**  
-📌 **[Acceso a Datos](https://github.com/compedro/AccesoADatos)**  
-📌 **[Dispositivos Moviles](https://github.com/compedro/Multimedia-DispositivosMoviles)**  
-📌 **[Servicios y Procesos](https://github.com/compedro/ServiciosProcesos)**  
-📌 **[Desarrollo de Interfaces](https://github.com/compedro/Interfaces)**
-
 
 ---
 
